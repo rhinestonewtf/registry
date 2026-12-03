@@ -2,7 +2,7 @@
   "name": "@rhinestone/registry",
   "version": "1.0.0",
   "description": "An Attestation Registry for securely using Smart Account Modules",
-  "license": "GPL-3.0",
+  "license": "GPL-3.0-only",
   "author": {
     "name": "Rhinestone",
     "url": "https://www.rhinestone.dev"
